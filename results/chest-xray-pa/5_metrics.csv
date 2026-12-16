@@ -1,0 +1,6 @@
+image,rms_contrast,entropy_bits,laplacian_variance,noise_in_flat_regions
+Original,0.187,7.434,17.0,0.87
+Global equalisation,0.2884,7.345,47.6,1.44
+CLAHE clip 2,0.2168,7.672,74.0,1.99
+CLAHE clip 5,0.2271,7.813,184.5,3.47
+"Median 5x5, then CLAHE clip 2",0.217,7.666,28.0,0.6
